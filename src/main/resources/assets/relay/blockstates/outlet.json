@@ -1,0 +1,20 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "relay:block/outlet",
+      "y": 0
+    },
+    "facing=east": {
+      "model": "relay:block/outlet",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "relay:block/outlet",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "relay:block/outlet",
+      "y": 270
+    }
+  }
+}

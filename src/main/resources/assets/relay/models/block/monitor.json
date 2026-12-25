@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "particle": "relay:block/case",
+    "north": "relay:block/monitor",
+    "south": "relay:block/monitor_back",
+    "up": "relay:block/top",
+    "down": "relay:block/top",
+    "east": "relay:block/case",
+    "west": "relay:block/case"
+  }
+}

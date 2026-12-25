@@ -1,0 +1,10 @@
+{
+  "block.relay.computer": "Relay Computer",
+  "block.relay.monitor": "Relay Monitor",
+  "itemGroup.relay.computers": "Relay Computers",
+  "item.relay.hdmi": "HDMI Cable",
+  "item.relay.power": "Power Cable",
+  "block.relay.outlet": "Power Outlet",
+  "block.relay.factory_output": "Factory Output",
+  "item.relay.factory_link": "Factory Link"
+}
